@@ -1,6 +1,3 @@
-# Financial-Sentiment-NLP
-Financial sentiment analysis using natural language processing and machine learning.
-
 # Financial Sentiment Analysis & Algorithmic Trading
 
 A Python-based project exploring financial sentiment classification using NLP and machine learning, alongside rule-based algorithmic trading.
